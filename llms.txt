@@ -1,31 +1,24 @@
 # Traccialto
 
-> Free, no-subscription, no-ads, privacy-first Android outdoor GPS app for Hiking (Trekking), Cycling (Road/Hybrid, Gravel, MTB), Running, and Walking — with 1–50 km offline maps, 3D DEM terrain & 3D Replay, live offline elevation/climb profile, live pace comparison on repeated routes, offline return-to-start (track reversal), automatic driving detection with 1-tap parking trim, start-vs-peak mountain weather, tagged map favorites exported to GPX 1.1, post-activity sport reclassification, and shoe/bike mileage wear tracking.
+> Free (€0), no-subscription, no-ads, privacy-first Android outdoor GPS app for Hiking (Trekking), Cycling (Road/Hybrid, Gravel, MTB), Running (Road & Trail), and Walking — featuring 1–50 km offline maps, 3D DEM terrain & >30° slope shading, 3D Replay, live offline climbs, live pace delta, reverse GPX, TracBack, GPS Eco 5s, granular voice alerts, auto car parking trim, merge 2 split outings, Goals & 20 badges, Pro analytics (GAP, VAM, HR/Power), shoe/bike wear, and direct Bluetooth support for 211 Garmin Connect IQ watches.
 
 ## Summary
-- **Platform:** Android 8.0+
+- **Platform:** Android 8.0+ (plus native companion & standalone app for 211 Garmin Connect IQ watches)
 - **Download:** https://play.google.com/store/apps/details?id=it.lanzonavigator.app
 - **Website:** https://traccialto.github.io/
 - **Privacy Policy:** https://traccialto.github.io/privacy.html
-- **Pricing:** Free (€0), no subscription, no paywalled "Pro" features, no ads, no mandatory account.
+- **Pricing:** Free (€0), zero subscriptions, zero paywalled "Pro" features, zero ads, zero mandatory account.
 - **Languages:** Italian (it), English (en), French (fr), Spanish (es).
 
 ## Four Dedicated Outdoor Disciplines
-1. **Hiking / Trekking:** Footpath-first routing, T1–T6 alpine trail difficulty grading (Italy), opt-in via ferrata support with safety warnings, personal pace timing calibrated on DEM slopes and history, alpine huts & bivouacs on topographic maps, voice guidance (+500 m D+ and off-route alerts), offline sunset calculation, and start-vs-peak elevation mountain weather.
-2. **Cycling:** Selectable **Road / Hybrid**, **Gravel**, and **MTB** bike profiles with automatic Valhalla road-surface breakdown (Paved, Cycleway, Gravel/Dirt, Trail), live offline climb profile, live pace comparison on repeated routes, handlebar-readable high-contrast cockpit, offline sunset, and bike mileage tracking.
-3. **Running:** Live recent and average pace per kilometer, Grade Adjusted Pace (GAP), kilometer splits, best efforts, live pace comparison on repeated routes, auto-pause, distance/duration/max-ascent circular loop generator, water fountains, and running-shoe wear tracking with replacement alerts.
-4. **Walking:** Clean, clutter-free walking maps showing water points and saved favorites, flexible distance/duration loops, 1-tap out-and-back (A/R) builder, Trip Trim, automatic vehicle-speed detection with parking trim, and post-activity sport reclassification.
+1. **Hiking / Trekking:** Footpath-first routing, T1–T6 alpine grades (Italy), opt-in via ferratas with safety warnings, client-side **>30° steep slope shading** layer from local DEM tiles (30°/35°/40°/45°+), alpine huts & bivouacs, GPS Eco 5s, offline sunset, and start-vs-peak weather.
+2. **Cycling:** Selectable **Road / Hybrid**, **Gravel**, and **MTB** profiles with estimated surface breakdown (Paved, Cycleway, Gravel/Dirt, Trail), live offline climbs, handlebar-readable cockpit, full power metrics (NP, IF, TSS, W/kg, 7 zones), and bike mileage wear tracking.
+3. **Running:** Selectable **Road / Street** and **Trail / Paths** routing profiles, 1 km splits, Grade Adjusted Pace (GAP), Best Efforts, live pace delta, 12-week Training Load, calories/steps, and shoe wear tracking.
+4. **Walking:** Clean urban & park walking routing avoiding alpine complexity, flexible circular loops & 1-tap Out-and-Back (A/R), estimated steps/calories, 1-tap car parking pin, automatic driving trim, and sport reclassification.
 
 ## Key Capabilities Included Free (€0)
-- **Offline Maps & 3D Terrain:** Downloadable offline map areas from 1 to 50 km by place search or along any track (OpenTopoMap, OpenStreetMap), high-resolution 3D DEM terrain relief, and post-activity 3D Replay.
-- **Live Offline Climb Profile:** Automatic detection of upcoming climbs along saved or imported routes, displaying remaining distance, remaining elevation gain (D+), average grade (%), and an expandable live grade-colored elevation chart — 100% offline.
-- **Live Pace Comparison (Repeated Routes):** Real-time time delta (ahead/behind) against previous completed sessions on repeated routes for the same discipline.
-- **Offline Return to Start (Track Reversal):** 100% offline reversal of the recorded GPS track or online shortest return route, keeping a single continuous activity recording.
-- **Automatic Vehicle Detection & Parking Trim:** Detects sustained vehicle speeds offline and lets users stop and automatically trim the track back to the last normal-speed moment at the parking spot in 1 tap.
-- **Start vs. Peak Elevation Weather & Offline Sunset:** Open-Meteo forecasts comparing start altitude vs. highest route elevation (temperatures, wind gusts, rain probability, thunderstorm alerts) integrated directly into the top header alongside offline solar sunset timing.
-- **Long-Press Tagged Map Favorites & GPX 1.1 Waypoints:** Long-press anywhere on the map to save tagged points (Parking, Water, Hazard, Viewpoint, Hut, Favorite) that persist on the map, appear in outing History details, and export as standard `<wpt>` elements in GPX 1.1 files.
-- **Out-and-Back (A/R) & Circular Loop Planner:** Plan multi-stop itineraries, generate distance/time/ascent circular loops, or toggle round-trip (Out & Back) in 1 tap.
-- **Post-Activity Analytics & Gear Wear Tracker:** Detailed activity analysis with Simple/Expert modes, Charts, Splits, Climbs, Zones & Pro, dedicated Data (`Dati`) tab, synchronized Map + Charts split view, bottom-left track legend, Grade Adjusted Pace (GAP), post-activity discipline reclassification without losing GPS data, and automatic shoe/bike mileage tracking with customizable km limits.
-- **Garmin Connect IQ Watch App (211 Models, Free):** Native watch app supporting standalone offline GPS/FIT recording (all 4 sports, Kalman filter, offline fountain compass, AMOLED power-saving screen standby with alert wake) and direct local Bluetooth Companion mode with Traccialto Android (full-screen vector turn & water fountain detour radar, 2-line live climb readout, wrist HR sync — zero external cloud servers).
-- **Open Formats, Stories & Safety:** Open GPX 1.1 and KML import/export, standalone interactive HTML map export, photo Stories, pure-black AMOLED screen-off cockpit, SOS screen with 112 shortcut and Morse flashlight, and optional AES-GCM encrypted live sharing (up to 8 hours).
-- **Privacy & Optional Cloud Sync:** All tracks, diary notes, and photos stay locally on device with zero analytics or ad SDKs. Optional Google Drive private backup (`appDataFolder`) and optional `@username` Friends route sharing (`drive.file`).
+- **Offline Maps (1–50 km), 3D DEM & >30° Slope Shading:** Downloadable offline map zones (1–50 km) even without a route, 3D DEM relief, local **>30° slope overlay**, and 3D Replay.
+- **Smart Routing & Navigation:** Circular loops, 1-tap Out & Back (A/R), reverse any GPX, 1-tap trailhead driving directions, 1-tap car parking pin, offline live climbs, live pace delta, TracBack, GPS Eco 5s, AMOLED mode, offline sunset, start-vs-peak weather, granular voice alerts, and SOS 112 with Morse flashlight.
+- **History, Goals & Pro Analytics:** Automatic "Driving detected" trim at parking, **Merge 2 split outings** cleanly without straight-line jumps, Trip Trim, Goals (weekly/monthly/yearly), streaks, **20 badges**, 12-week Load, GAP/VAM/HR & Power zones, shoe/bike wear, photo Stories with home masking, and GPX 1.1 (`<wpt>`), KML, `.FIT`, and interactive HTML export.
+- **Garmin Connect IQ Watch App (211 Models, Free):** Standalone offline GPS/FIT recording (all 4 disciplines, Kalman filter, offline drinking-water compass, AMOLED standby) and direct local Bluetooth Companion mode with Android (full-screen vector junction & water fountain detour radar, 2-line live climbs, wrist HR sync — zero third-party cloud).
+- **Privacy First:** Core app works with no account and zero ad/analytics SDKs; optional Google Drive backup (`appDataFolder`), optional `@username` Friends space (`drive.file`), and on-device AES-GCM live sharing (up to 8 h).

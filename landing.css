@@ -867,26 +867,35 @@ section[id] {
   font-weight: 600;
 }
 
-.feature-spec-list {
-  margin: auto 0 0;
-  padding: 14px 0 0;
-  border-top: 1px solid var(--line);
-  list-style: none;
+/* Card 4 Structured Pillars Box (balances AMOLED card without vertical voids) */
+.tool-pillars-box {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--r-sm);
+  padding: 12px;
+  margin-top: auto;
   display: grid;
-  gap: 7px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+.tool-pillar-item {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--r-sm);
+  padding: 12px 13px;
+}
+.tool-pillar-item strong {
+  display: block;
   font-size: 13px;
-  color: var(--ink);
-}
-.feature-spec-list li {
-  display: flex;
-  align-items: baseline;
-  gap: 8px;
-  line-height: 1.45;
-}
-.feature-spec-list .check-mark {
-  color: var(--pine);
   font-weight: 800;
-  flex: none;
+  color: var(--pine);
+  margin-bottom: 4px;
+}
+.tool-pillar-item span {
+  display: block;
+  font-size: 12px;
+  line-height: 1.45;
+  color: var(--ink-soft);
 }
 
 /* 05: Deep Pine Privacy Section (clean hairline grid, no blur glows) */
@@ -1180,37 +1189,36 @@ section[id] {
   font-weight: 800;
 }
 
-/* Watch Ecosystem Section (kept hidden until physical watch testing completes) */
-[data-watch-preview="true"] {
-  display: none !important;
-}
-
-/* Real App Demo Video & Live Screenshot Gallery */
+/* Real App & Garmin Demo Video Split Cards */
 .demo-video-card {
   background: var(--surface);
   border: 1px solid var(--line-strong);
   border-radius: var(--r-lg);
-  padding: 24px;
+  padding: 22px 24px;
   margin-bottom: 24px;
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.35fr);
+  gap: 20px 28px;
+  align-items: center;
 }
 .demo-video-head {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr);
-  gap: 16px 28px;
-  align-items: end;
-  margin-bottom: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 0;
 }
 .demo-video-head h3 {
   margin: 0;
   font-family: var(--font-serif);
-  font-size: 22px;
+  font-size: clamp(20px, 2.2vw, 24px);
   color: var(--pine);
   letter-spacing: -0.015em;
+  line-height: 1.2;
 }
 .demo-video-head p {
   margin: 0;
   font-size: 14px;
-  line-height: 1.55;
+  line-height: 1.58;
   color: var(--ink-soft);
 }
 .demo-video-shell {
@@ -1235,10 +1243,10 @@ section[id] {
   background: var(--surface);
   border: 1px solid var(--line-strong);
   border-radius: var(--r-lg);
-  padding: 26px 26px 24px;
+  padding: 24px;
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 10px;
 }
 .watch-card-kicker {
   font-size: 11px;
@@ -1250,15 +1258,36 @@ section[id] {
 .watch-card h3 {
   margin: 0;
   font-family: var(--font-serif);
-  font-size: 22px;
+  font-size: 21px;
   color: var(--ink);
   letter-spacing: -0.015em;
 }
 .watch-card p {
-  margin: 0;
+  margin: 0 0 4px;
   font-size: 14px;
   color: var(--ink-soft);
-  line-height: 1.58;
+  line-height: 1.55;
+}
+.watch-spec-list {
+  margin: auto 0 0;
+  padding: 12px 0 0;
+  border-top: 1px solid var(--line);
+  list-style: none;
+  display: grid;
+  gap: 7px;
+  font-size: 13px;
+  color: var(--ink);
+}
+.watch-spec-list li {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  line-height: 1.45;
+}
+.watch-spec-list .check-mark {
+  color: var(--pine);
+  font-weight: 800;
+  flex: none;
 }
 
 /* Responsive */
@@ -1267,7 +1296,7 @@ section[id] {
   .section-head,
   .privacy-grid,
   .faq-container,
-  .demo-video-head {
+  .demo-video-card {
     grid-template-columns: 1fr;
     gap: 20px;
   }
@@ -1344,6 +1373,9 @@ section[id] {
   }
   .demo-video-card {
     padding: 16px;
+  }
+  .tool-pillars-box {
+    grid-template-columns: 1fr;
   }
   .modes-strips {
     height: 250px;
