@@ -14,12 +14,8 @@
       bikeImgAlt: "Bicicletta gravel lungo un passo montano",
       runImgAlt: "Corsa lungo pista pedonale e fiume",
       walkImgAlt: "Camminata su viale alberato lungo il lago",
-      ui1ImgAlt: "Mappa topografica offline OpenTopoMap con tracciato ad anello in montagna",
-      ui2ImgAlt: "Tracciato urbano su mappa OpenStreetMap a Roma in Traccialto",
-      ui3ImgAlt: "Vista Replay 3D alpino in Traccialto con traccia bicolore e cursore direzionale",
-      feat1ImgAlt: "Vista reale 3D DEM dell'intero massiccio delle Odle con percorso alpino e controllo 2D/3D in Traccialto",
-      feat2ImgAlt: "Itinerario circolare ad anello a Roma in Traccialto con confronto tra tre alternative",
-      feat3BoxAria: "Anteprima modalità AMOLED e calcolo tramonto offline",
+      feat1BoxAria: "Fasce pendenza locale e aree offline",
+      feat2BoxAria: "Parametri anello e ripartizione del fondo",
       qrAlt: "QR Code per aprire Traccialto su Google Play",
       footerPrivacyLink: "Informativa Privacy",
 
@@ -34,7 +30,7 @@
       heroTitle: "Un’unica app,<br>quattro discipline.",
       heroLead: "Pianifica, naviga offline e rivedi ogni uscita su Android: mappe 1–50 km, 3D DEM, salite live, GPS Eco 5s e sync Garmin Connect IQ. Tutto incluso a 0 €, senza account né pubblicità.",
       btnHeroDownload: "Scarica gratis su Google Play",
-      btnHeroExplore: "Confronta le 4 modalità",
+      btnHeroExplore: "Guarda l’app in 30 s",
 
       spec1Val: "4 attività",
       spec1Lbl: "Motori e POI dedicati",
@@ -90,8 +86,6 @@
       walkF3: "<strong>Passi, calorie, 20 medaglie</strong>, diario foto e taglio automatico in auto",
       walkPill: "Perfetta per passeggiate, parchi e cammini leggeri",
 
-      startNum: "02 / DALL’IDEA ALL’USCITA",
-      startTitle: "Meno preparativi. Più tempo fuori.",
       s1Title: "Scegli l’attività",
       s1Desc: "Trekking, bicicletta, corsa o camminata: metriche, punti sulla mappa e pianificazione seguono la tua scelta.",
       s2Title: "Prepara la tua uscita",
@@ -99,65 +93,53 @@
       s3Title: "Parti e ritrova i tuoi progressi",
       s3Desc: "Segui il percorso o registra liberamente. Al ritorno trovi mappa, tempi e profilo nel tuo storico.",
 
-      showNum: "03 / DENTRO L’APP",
+      showNum: "02 / DENTRO L’APP",
       showTitle: "Progettata per leggersi bene in ogni uscita all’aperto.",
-      showDesc: "Esempio delle schermate incluse gratis su Android: navigazione dedicata per tutte e 4 le attività, anelli su misura con zone 1–50 km, Replay 3D e Storie fotografiche.",
-      show1Title: "Mappa topografica, T1–T6 & tramonto offline",
-      show1Desc: "Indicazioni vocali alle svolte, avviso fuori rotta e calcolo solare senza campo telefonico.",
-      show2Title: "Bici, Corsa & Camminata con anelli su misura",
-      show2Desc: "Routing per ciclovie, passo al km nella corsa, mappa pulita per passeggiare e aree offline 1–50 km.",
-      show3Title: "Replay 3D, Storie foto & export HTML",
-      show3Desc: "Rivivi la traccia in 3D, crea una Storia con i dati dell’uscita o esporta una pagina web autonoma.",
-      ui1Chip1: "T3 · Sentiero alpino",
-      ui1Chip2: "☀ Tramonto 18:14 · 3h 20m luce",
-      ui1M1: "Quota",
-      ui1M3: "Passo reale",
-      ui2Chip1: "Anello Bicicletta",
-      ui2Chip2: "Ciclovie & sterrato",
-      ui2M1: "Distanza",
-      ui2M2: "D+ Max",
-      ui2M3: "Zona offline",
-      ui3Chip1: "Replay 3D pronto",
-      ui3Chip2: "HTML interattivo",
-      ui3M1: "Percorso",
-      ui3M2: "Salita",
-      ui3M3: "Esporta",
+      showDesc: "Guarda 30 secondi di app su Android: navigazione dedicata per tutte e 4 le attività, anelli su misura con zone 1–50 km, Replay 3D e Storie.",
 
-      featNum: "04 / STRUMENTI PER IL TERRENO",
+      featNum: "03 / VANTAGGI SUL TERRENO",
       featIntroTitle: "Strumenti costruiti per il terreno reale.",
-      featIntroDesc: "Prepara l’itinerario, osserva il terreno e scegli quali dati tenere a vista durante l’uscita.",
+      featIntroDesc: "Prepara l’itinerario, previeni gli imprevisti e tieni ogni dato chiave leggibile durante la marcia.",
 
       feat1Tag: "Morfologia & Mappe Offline",
-      feat1Title: "Rilievi 3D DEM, pendenze >30° & zone offline 1–50 km",
-      feat1Desc: "Esplora versanti e creste con il modello 3D DEM, attiva il layer locale Pendenze >30° (30°/35°/40°/45°+) per la sicurezza invernale e scarica aree 1–50 km anche senza rete.",
+      feat1Title: "Esplora in 3D e previeni i tratti critici offline",
+      feat1Desc: "Scarica aree da 1 a 50 km anche senza traccia pronta, osserva versanti in 3D DEM e attiva il layer locale Pendenze >30° senza campo.",
+      feat1BoxHead: "LAYER PENDENZE LOCALE >30°",
+      feat1BoxBadge: "OFFLINE · DEM 3D",
+      feat1Slope1: "Ripido moderato",
+      feat1Slope2: "Impegnativo",
+      feat1Slope3: "Molto ripido",
+      feat1Slope4: "Pareti e canali",
+      feat1BoxFoot: "Calcolato in locale dai rilievi DEM · Zone scaricabili 1–50 km",
 
       feat2Tag: "Itinerari Circolari",
-      feat2Title: "Un anello, come lo vuoi tu",
-      feat2Desc: "Imposta distanza o durata e un limite al dislivello: scegli tra le alternative sulla rete della tua disciplina, con stima del fondo e tasto rapido A/R (richiede rete).",
+      feat2Title: "Anelli su misura con il fondo stradale giusto",
+      feat2Desc: "Imposta distanza, durata e limite al dislivello: valuta il fondo (asfalto, ciclabile, sterrato, sentiero) e crea un A/R con un tocco (richiede rete).",
+      feat2BoxHead: "ESEMPIO ANELLO SU MISURA",
+      feat2BoxBadge: "TASTO RAPIDO A/R",
       feat2Dist: "Distanza",
       feat2Gain: "Dislivello",
       feat2Est: "Stima",
-      ui1Credit: "Cartografia: © <a href=\"https://www.openstreetmap.org/copyright\" target=\"_blank\" rel=\"noopener noreferrer\">OpenStreetMap contributors</a> · SRTM/Sonny · <a href=\"https://opentopomap.org\" target=\"_blank\" rel=\"noopener noreferrer\">OpenTopoMap</a> (<a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY-SA 3.0</a>)",
-      ui2Credit: "Cartografia: © <a href=\"https://www.openstreetmap.org/copyright\" target=\"_blank\" rel=\"noopener noreferrer\">OpenStreetMap contributors</a>",
-      ui3Credit: "Ortofoto 2024 Regione autonoma Valle d’Aosta (<a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY 4.0</a>) · Terreno: <a href=\"https://mapterhorn.com/attribution/\" target=\"_blank\" rel=\"noopener noreferrer\">Mapterhorn</a>",
-      feat1Credit: "© Provincia autonoma di Bolzano · Ortofoto 2023 (<a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY 4.0</a>) · Terreno: <a href=\"https://mapterhorn.com/attribution/\" target=\"_blank\" rel=\"noopener noreferrer\">Mapterhorn</a>",
-      feat2Credit: "Cartografia: © <a href=\"https://www.openstreetmap.org/copyright\" target=\"_blank\" rel=\"noopener noreferrer\">OpenStreetMap contributors</a>",
+      feat2Surf1: "Ciclabile",
+      feat2Surf2: "Asfalto",
+      feat2Surf3: "Sterrato",
+      feat2Surf4: "Sentiero",
 
-      feat3Tag: "Efficienza & Luce Naturale",
-      feat3Title: "Display AMOLED, GPS Eco 5s & tramonto offline",
-      feat3Desc: "Schermo nero ad alta autonomia, GPS Eco ogni 5 s per uscite di più giorni, meteo partenza vs vetta e tramonto calcolato 100% offline.",
-      feat3Header: "MODALITÀ AMOLED ATTIVA",
-      feat3Gps: "GPS: PRECISO",
-      feat3Altitude: "Quota Attuale",
-      feat3Gain: "Dislivello D+",
-      feat3Dist: "Distanza",
-      feat3Battery: "Tempo attivo",
-      feat3SunsetLeft: "☀ Tramonto oggi 18:14",
-      feat3SunsetRight: "3h 20m luce · calcolo offline",
+      feat3Tag: "Efficienza & Rientro",
+      feat3Title: "Rientra prima del buio con giorni di batteria",
+      feat3Desc: "Schermo AMOLED puro nero, GPS Eco 5 s per risparmiare batteria e tramonto calcolato in locale con meteo in vetta.",
+      feat3P1Title: "Schermo AMOLED puro nero",
+      feat3P1Desc: "Interfaccia essenziale su sfondo nero per ridurre i consumi durante la marcia.",
+      feat3P2Title: "Modalità GPS Eco (5 s)",
+      feat3P2Desc: "Riduce la frequenza del fix GPS per escursioni lunghe e trek di più giorni.",
+      feat3P3Title: "Tramonto calcolato offline",
+      feat3P3Desc: "Orario del crepuscolo, luce residua e avviso di arrivo dopo il buio senza campo.",
+      feat3P4Title: "Meteo partenza vs vetta",
+      feat3P4Desc: "Confronto vento, raffiche e temporali tra quota iniziale e punto più alto.",
 
-      feat4Tag: "Navigazione, Storico & Sicurezza",
-      feat4Title: "Salite live, taglio auto, Traguardi & Replay 3D",
-      feat4Desc: "Tutto quello che serve sul sentiero e a fine uscita — zero paywall, nessuna funzione bloccata dietro abbonamento.",
+      feat4Tag: "Sul Sentiero & Storico",
+      feat4Title: "Salite live, taglio auto e zero abbonamenti",
+      feat4Desc: "Tutto quello che serve sul sentiero e a fine uscita — senza funzioni bloccate dietro canoni mensili.",
       feat4P1Title: "Salite live & Rientro offline",
       feat4P1Desc: "Pendenza e D+ residuo live offline, confronto passo, senso inverso sui GPX e TracBack.",
       feat4P2Title: "Riparazione & Taglio in auto",
@@ -167,7 +149,7 @@
       feat4P4Title: "Traguardi, Replay 3D & Pro",
       feat4P4Desc: "Obiettivi, streak, 20 medaglie, Carico 12 sett., usura scarpe/bici ed export HTML/GPX.",
 
-      privNum: "07 / PRIVACY E CONTROLLO",
+      privNum: "05 / PRIVACY E CONTROLLO",
       privTitle: "I tuoi percorsi appartengono solo a te.",
       privDesc: "Lo storico rimane sul telefono, senza alcun account obbligatorio. Servizi cartografici online, backup Drive, Amici e condivisione live sono gestibili nelle impostazioni e inviano solo i dati necessari alla funzione richiesta.",
       privB1Title: "Il tuo storico sul dispositivo",
@@ -180,7 +162,7 @@
       privB3Desc: "Né questo sito né l’app includono Google Analytics, Facebook Pixel o reti pubblicitarie di monetizzazione.",
       privBtn: "Leggi l’informativa completa sulla privacy",
 
-      faqNum: "08 / DOMANDE FREQUENTI",
+      faqNum: "06 / DOMANDE FREQUENTI",
       faqTitle: "Tutto quello che c’è da sapere.",
       faqDesc: "Risposte semplici e trasparenti su funzioni incluse, funzionamento offline, privacy e compatibilità con i tuoi dispositivi Android.",
       q1: "Traccialto è davvero gratuita senza abbonamenti?",
@@ -204,9 +186,17 @@
       qrDesc: "Inquadra il QR col telefono per installare",
       closingFoot: "Android 8+ · Gratis · Senza pubblicità",
       navWatches: "Garmin",
-      incNum: "05 / TUTTO INCLUSO A 0 €",
-      incTitle: "Funzioni complete incluse gratis, senza piani a pagamento.",
-      incDesc: "Nessun paywall, nessuna prova a scadenza e nessun account obbligatorio: ogni strumento di pianificazione, navigazione offline, analisi e sicurezza di Traccialto è subito disponibile gratuitamente sul tuo dispositivo Android.",
+      incNum: "TUTTO INCLUSO A 0 €",
+      incTitle: "Quello che altrove richiede un abbonamento, qui è gratis.",
+      incDesc: "Nessun paywall, nessuna prova a scadenza e nessun account obbligatorio.",
+      cmp1Lbl: "Mappe offline 1–50 km & 3D DEM",
+      cmp2Lbl: "Salite live, pendenze >30° & Eco",
+      cmp3Lbl: "Export GPX 1.1, KML & Replay 3D",
+      cmp4Lbl: "Pubblicità, account o paywall",
+      cmp4Val: "Zero · Per sempre",
+      incDrawerBtn: "Esplora l’elenco completo delle funzioni incluse (4 categorie)",
+      videoPlayBtn: "Guarda anteprima (30 s)",
+      watchPlayBtn: "Guarda anteprima (16 s)",
       incFreeBadge: "Incluso · 0 €",
       incC1Title: "Pianificazione & Cartografia",
       incC1I1: "<strong>Zone offline 1–50 km</strong>, 3D DEM e layer pendenze &gt;30° locale",
@@ -228,7 +218,7 @@
       incC4I2: "<strong>Zero pubblicità e zero SDK</strong> di tracciamento o profilazione",
       incC4I3: "<strong>Backup privato Google Drive</strong> nella cartella nascosta <code>appDataFolder</code>",
       incC4I4: "<strong>Sezione Amici facoltativa</strong> con <code>@username</code> senza esporre email",
-      watchNum: "06 / OROLOGI GARMIN CONNECT IQ",
+      watchNum: "04 / OROLOGI GARMIN CONNECT IQ",
       watchTitle: "Anche al polso con Garmin Connect IQ.",
       watchDesc: "Esci con il telefono nello zaino oppure solo con il tuo Garmin: archi FC e velocità, profilo salite live, radar vettoriale incroci e fontane, bussola acqua offline e standby schermo AMOLED, con sincronizzazione Bluetooth diretta nello Storico senza cloud di terze parti.",
       watchWearKicker: "Garmin · Modalità Companion Bluetooth",
@@ -267,12 +257,8 @@
       bikeImgAlt: "Gravel bicycle along a mountain pass",
       runImgAlt: "Running along a riverside pedestrian track",
       walkImgAlt: "Walking on a tree-lined lakeside path",
-      ui1ImgAlt: "Offline OpenTopoMap topographic loop route in the mountains",
-      ui2ImgAlt: "Urban cycling route on OpenStreetMap in Rome inside Traccialto",
-      ui3ImgAlt: "Alpine 3D Replay view in Traccialto with two-tone progress track and directional cursor",
-      feat1ImgAlt: "Real 3D DEM view of the full Odle Dolomite massif with mountain route and 2D/3D toggle in Traccialto",
-      feat2ImgAlt: "Generated circular loop route in Rome inside Traccialto comparing three loop options",
-      feat3BoxAria: "Preview of AMOLED mode and offline sunset calculation",
+      feat1BoxAria: "Local slope angle bands and offline map zones",
+      feat2BoxAria: "Loop parameters and road surface breakdown",
       qrAlt: "QR code to open Traccialto on Google Play",
       footerPrivacyLink: "Privacy Policy",
 
@@ -287,7 +273,7 @@
       heroTitle: "One app,<br>four disciplines.",
       heroLead: "Plan, navigate offline, and review every outing on Android: 1–50 km maps, 3D DEM, live climbs, GPS Eco 5s & Garmin Connect IQ sync. All included at €0, no account or ads.",
       btnHeroDownload: "Get it free on Google Play",
-      btnHeroExplore: "Compare all 4 modes",
+      btnHeroExplore: "Watch app in 30s",
 
       spec1Val: "4 activities",
       spec1Lbl: "Dedicated routing & POIs",
@@ -343,8 +329,6 @@
       walkF3: "<strong>Steps, calories, 20 badges</strong>, photo diary &amp; automatic car parking trim",
       walkPill: "Ideal for city walks, parks, and gentle paths",
 
-      startNum: "02 / FROM PLAN TO OUTING",
-      startTitle: "Less preparation. More time outdoors.",
       s1Title: "Choose your activity",
       s1Desc: "Hiking, cycling, running, or walking: metrics, map points, and planning adapt to your choice.",
       s2Title: "Prepare your outing",
@@ -352,65 +336,53 @@
       s3Title: "Head out and track your progress",
       s3Desc: "Follow the track or record freely. Find map, times, and elevation profile in your history upon return.",
 
-      showNum: "03 / INSIDE THE APP",
+      showNum: "02 / INSIDE THE APP",
       showTitle: "Designed to stay readable on every outdoor route.",
-      showDesc: "Preview of key screens included free on Android: dedicated navigation across all 4 activities, custom loops with 1–50 km offline areas, 3D Replay, and photo Stories.",
-      show1Title: "Topo maps, T1–T6 & offline sunset",
-      show1Desc: "Turn-by-turn voice prompts, off-route alert, and zero-signal daylight timing.",
-      show2Title: "Cycling, Running & Walking with smart loops",
-      show2Desc: "Cycleway routing, running pace per km, clean walking maps, and 1–50 km offline areas.",
-      show3Title: "3D Replay, photo Stories & HTML export",
-      show3Desc: "Revisit your track in 3D, build a photo Story card, or export a standalone web page.",
-      ui1Chip1: "T3 · Alpine trail",
-      ui1Chip2: "☀ Sunset 18:14 · 3h 20m light",
-      ui1M1: "Altitude",
-      ui1M3: "Your pace",
-      ui2Chip1: "Cycling Loop",
-      ui2Chip2: "Cycleways & gravel",
-      ui2M1: "Distance",
-      ui2M2: "Max D+",
-      ui2M3: "Offline zone",
-      ui3Chip1: "3D Replay ready",
-      ui3Chip2: "Interactive HTML",
-      ui3M1: "Route",
-      ui3M2: "Climb",
-      ui3M3: "Export",
+      showDesc: "Watch 30 seconds of the real Android app: dedicated routing for all 4 activities, custom loops with 1–50 km offline areas, 3D Replay, and Stories.",
 
-      featNum: "04 / REAL TERRAIN TOOLS",
+      featNum: "03 / TERRAIN BENEFITS",
       featIntroTitle: "Tools built for real terrain.",
-      featIntroDesc: "Plan your route, inspect the terrain, and choose which metrics stay visible on screen.",
+      featIntroDesc: "Plan your route, handle trail surprises, and keep every essential metric readable on the move.",
 
       feat1Tag: "Terrain Morphology & Offline Areas",
-      feat1Title: "3D DEM relief, >30° slope shading & 1–50 km offline zones",
-      feat1Desc: "Explore slopes and ridges with the 3D DEM model, turn on the local >30° Slope Angle layer (30°/35°/40°/45°+) for winter safety, and download 1–50 km areas offline.",
+      feat1Title: "Explore in 3D & spot steep terrain offline",
+      feat1Desc: "Download 1–50 km zones even before creating a route, inspect slopes in 3D DEM, and enable the local >30° Slope layer offline.",
+      feat1BoxHead: "LOCAL >30° SLOPE LAYER",
+      feat1BoxBadge: "OFFLINE · 3D DEM",
+      feat1Slope1: "Moderate steep",
+      feat1Slope2: "Demanding",
+      feat1Slope3: "Very steep",
+      feat1Slope4: "Cliffs & chutes",
+      feat1BoxFoot: "Computed locally from DEM relief · Downloadable 1–50 km zones",
 
       feat2Tag: "Circular Routes",
-      feat2Title: "A loop route, just how you want it",
-      feat2Desc: "Set distance or duration plus an optional climb cap: compare options on your sport's network, with surface breakdown and 1-tap Out & Back (requires internet).",
+      feat2Title: "Custom loops on the right riding or running surface",
+      feat2Desc: "Set distance, duration, and elevation cap: review surface breakdown (paved, cycleway, dirt, trail) and build an Out & Back in 1 tap (online).",
+      feat2BoxHead: "CUSTOM LOOP EXAMPLE",
+      feat2BoxBadge: "1-TAP OUT & BACK",
       feat2Dist: "Distance",
       feat2Gain: "Elevation",
       feat2Est: "Estimate",
-      ui1Credit: "Map data: © <a href=\"https://www.openstreetmap.org/copyright\" target=\"_blank\" rel=\"noopener noreferrer\">OpenStreetMap contributors</a> · SRTM/Sonny · <a href=\"https://opentopomap.org\" target=\"_blank\" rel=\"noopener noreferrer\">OpenTopoMap</a> (<a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY-SA 3.0</a>)",
-      ui2Credit: "Map data: © <a href=\"https://www.openstreetmap.org/copyright\" target=\"_blank\" rel=\"noopener noreferrer\">OpenStreetMap contributors</a>",
-      ui3Credit: "Orthophoto 2024 Autonomous Region Valle d’Aosta (<a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY 4.0</a>) · Terrain: <a href=\"https://mapterhorn.com/attribution/\" target=\"_blank\" rel=\"noopener noreferrer\">Mapterhorn</a>",
-      feat1Credit: "© Autonomous Province of Bolzano · Orthophoto 2023 (<a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY 4.0</a>) · Terrain: <a href=\"https://mapterhorn.com/attribution/\" target=\"_blank\" rel=\"noopener noreferrer\">Mapterhorn</a>",
-      feat2Credit: "Map data: © <a href=\"https://www.openstreetmap.org/copyright\" target=\"_blank\" rel=\"noopener noreferrer\">OpenStreetMap contributors</a>",
+      feat2Surf1: "Cycleway",
+      feat2Surf2: "Paved",
+      feat2Surf3: "Gravel/Dirt",
+      feat2Surf4: "Trail",
 
-      feat3Tag: "Energy Efficiency & Natural Light",
-      feat3Title: "AMOLED cockpit, GPS Eco 5s & offline sunset",
-      feat3Desc: "High-autonomy black screen, GPS Eco every 5 s for multi-day treks, start vs. peak mountain weather, and sunset computed 100% offline.",
-      feat3Header: "AMOLED MODE ACTIVE",
-      feat3Gps: "GPS: ACCURATE",
-      feat3Altitude: "Current Alt.",
-      feat3Gain: "Elevation D+",
-      feat3Dist: "Distance",
-      feat3Battery: "Active time",
-      feat3SunsetLeft: "☀ Sunset today 18:14",
-      feat3SunsetRight: "3h 20m light · offline calc",
+      feat3Tag: "Battery & Daylight",
+      feat3Title: "Get back before dark with multi-day battery",
+      feat3Desc: "Pure-black AMOLED cockpit, 5s GPS Eco battery mode, and local offline sunset paired with peak elevation weather.",
+      feat3P1Title: "Pure-black AMOLED cockpit",
+      feat3P1Desc: "Essential high-contrast view on true black background to extend screen battery life.",
+      feat3P2Title: "GPS Eco mode (5 s)",
+      feat3P2Desc: "Lowers GPS polling rate on multi-day treks and endurance hikes for extra battery life.",
+      feat3P3Title: "Offline sunset calculation",
+      feat3P3Desc: "Sun-down time, remaining daylight & dark-arrival alert computed with zero signal.",
+      feat3P4Title: "Start vs. peak elevation weather",
+      feat3P4Desc: "Compare wind gusts and storm alerts between trailhead and highest climb altitude.",
 
-      feat4Tag: "Navigation, History & Safety",
-      feat4Title: "Live climbs, car trim, Goals & 3D Replay",
-      feat4Desc: "Everything you need on the trail and after your outing — zero paywalls, no features locked behind subscriptions.",
+      feat4Tag: "Trail & History",
+      feat4Title: "Live climbs, auto car trim & zero subscriptions",
+      feat4Desc: "Everything you need on the route and afterward — with zero paywalled features or monthly fees.",
       feat4P1Title: "Live climbs & Offline return",
       feat4P1Desc: "Offline grade and remaining D+, live pace delta, reverse any GPX, and TracBack.",
       feat4P2Title: "Fix & Car parking trim",
@@ -420,7 +392,7 @@
       feat4P4Title: "Goals, 3D Replay & Pro stats",
       feat4P4Desc: "Goals, streaks, 20 badges, 12-week Load, shoe/bike wear, and interactive HTML/GPX export.",
 
-      privNum: "07 / PRIVACY & CONTROL",
+      privNum: "05 / PRIVACY & CONTROL",
       privTitle: "Your routes belong only to you.",
       privDesc: "Your history stays on your device with no mandatory account. Online map services, Drive backup, Friends, and live sharing can be managed in Settings and send only what is required for the requested feature.",
       privB1Title: "History stored on device",
@@ -433,7 +405,7 @@
       privB3Desc: "Neither this website nor the app include Google Analytics, Facebook Pixel, or monetization ad networks.",
       privBtn: "Read full privacy policy",
 
-      faqNum: "08 / FREQUENT QUESTIONS",
+      faqNum: "06 / FREQUENT QUESTIONS",
       faqTitle: "Everything you need to know.",
       faqDesc: "Clear, transparent answers on included features, offline usage, privacy, and Android compatibility.",
       q1: "Is Traccialto truly free without subscriptions?",
@@ -457,9 +429,17 @@
       qrDesc: "Scan the QR code with your phone to install",
       closingFoot: "Android 8+ · Free · Zero Ads",
       navWatches: "Garmin",
-      incNum: "05 / ALL INCLUDED AT €0",
-      incTitle: "Complete outdoor capabilities included free, no paywalls.",
-      incDesc: "No subscription tiers, no expiring trials, and no mandatory account: every planning, offline navigation, analysis, and safety feature in Traccialto is immediately available free on Android.",
+      incNum: "ALL INCLUDED AT €0",
+      incTitle: "What costs a subscription elsewhere stays free here.",
+      incDesc: "Zero paywalls, zero expiring trials, and no mandatory account.",
+      cmp1Lbl: "1–50 km offline maps & 3D DEM",
+      cmp2Lbl: "Live climbs, >30° slopes & Eco",
+      cmp3Lbl: "GPX 1.1, KML & 3D Replay export",
+      cmp4Lbl: "Ads, account or paywall",
+      cmp4Val: "Zero · Forever",
+      incDrawerBtn: "View full list of included features (4 categories)",
+      videoPlayBtn: "Watch walkthrough (30s)",
+      watchPlayBtn: "Watch watch demo (16s)",
       incFreeBadge: "Included · €0",
       incC1Title: "Planning & Offline Maps",
       incC1I1: "<strong>1–50 km offline zones</strong>, 3D DEM & local &gt;30° steep slope layer",
@@ -481,7 +461,7 @@
       incC4I2: "<strong>Zero ads and zero SDKs</strong> for behavioral tracking or profiling",
       incC4I3: "<strong>Private Google Drive backup</strong> inside your hidden <code>appDataFolder</code>",
       incC4I4: "<strong>Optional Friends space</strong> using <code>@username</code> without exposing email",
-      watchNum: "06 / GARMIN CONNECT IQ WATCHES",
+      watchNum: "04 / GARMIN CONNECT IQ WATCHES",
       watchTitle: "On your wrist with Garmin Connect IQ.",
       watchDesc: "Keep your phone in your pack or head out watch-only: HR and speed arcs, live climbs, full-screen turn & water fountain radar, offline drinking-water compass, and AMOLED screen standby — syncing directly over Bluetooth without third-party clouds.",
       watchWearKicker: "Garmin · Bluetooth Companion Mode",
@@ -520,12 +500,8 @@
       bikeImgAlt: "Vélo gravel le long d'un col de montagne",
       runImgAlt: "Course le long d'une voie piétonne en bord de rivière",
       walkImgAlt: "Marche sur un chemin arboré au bord du lac",
-      ui1ImgAlt: "Boucle de montagne sur carte topographique OpenTopoMap hors-ligne",
-      ui2ImgAlt: "Itinéraire urbain à Rome sur OpenStreetMap dans Traccialto",
-      ui3ImgAlt: "Vue Replay 3D alpine dans Traccialto avec tracé bicolore et curseur directionnel",
-      feat1ImgAlt: "Vue réelle 3D DEM du massif complet des Odle avec tracé alpin et bouton 2D/3D dans Traccialto",
-      feat2ImgAlt: "Itinéraire en boucle à Rome dans Traccialto avec comparaison de trois alternatives",
-      feat3BoxAria: "Aperçu du mode AMOLED et calcul hors-ligne du coucher du soleil",
+      feat1BoxAria: "Tranches de pente locale et zones hors ligne",
+      feat2BoxAria: "Paramètres de boucle et répartition du revêtement",
       qrAlt: "Code QR pour ouvrir Traccialto sur Google Play",
       footerPrivacyLink: "Politique de confidentialité",
 
@@ -540,7 +516,7 @@
       heroTitle: "Une seule app,<br>quatre disciplines.",
       heroLead: "Planifiez, naviguez hors ligne et analysez vos sorties sur Android : cartes 1–50 km, 3D DEM, montées live, GPS Eco 5s et sync Garmin Connect IQ. Tout inclus à 0 €, sans compte ni pub.",
       btnHeroDownload: "Télécharger gratuit sur Google Play",
-      btnHeroExplore: "Comparer les 4 modes",
+      btnHeroExplore: "Voir l’app en 30 s",
 
       spec1Val: "4 activités",
       spec1Lbl: "Routage et POI dédiés",
@@ -596,8 +572,6 @@
       walkF3: "<strong>Pas, calories, 20 médailles</strong>, carnet photo et coupe auto en voiture",
       walkPill: "Parfaite pour balades, parcs et promenades légères",
 
-      startNum: "02 / DE L'IDÉE À LA SORTIE",
-      startTitle: "Moins de préparatifs. Plus de temps dehors.",
       s1Title: "Choisissez l'activité",
       s1Desc: "Randonnée, vélo, course ou marche : métriques, points sur carte et calculs s'adaptent à votre choix.",
       s2Title: "Préparez votre sortie",
@@ -605,65 +579,53 @@
       s3Title: "Partez et suivez vos progrès",
       s3Desc: "Suivez la trace ou enregistrez librement. Retrouvez carte, temps et profil dans votre historique.",
 
-      showNum: "03 / DANS L'APP",
+      showNum: "02 / DANS L'APP",
       showTitle: "Conçue pour rester lisible sur chaque sortie outdoor.",
-      showDesc: "Aperçu des écrans inclus gratuitement sur Android : navigation dédiée aux 4 activités, boucles sur mesure et zones 1–50 km, Replay 3D et Stories photo.",
-      show1Title: "Carte topo, T1–T6 & coucher du soleil",
-      show1Desc: "Guidage vocal aux bifurcations, alerte hors-trace et heure solaire sans réseau.",
-      show2Title: "Vélo, Course & Marche avec boucles sur mesure",
-      show2Desc: "Routage cyclable, allure au km en course, carte marche épurée et zones hors-ligne 1–50 km.",
-      show3Title: "Replay 3D, Stories photo & export HTML",
-      show3Desc: "Revivez la trace en 3D, créez une Story photo ou exportez une page web autonome.",
-      ui1Chip1: "T3 · Sentier alpin",
-      ui1Chip2: "☀ Coucher 18:14 · 3h 20m jour",
-      ui1M1: "Altitude",
-      ui1M3: "Votre allure",
-      ui2Chip1: "Boucle Vélo",
-      ui2Chip2: "Pistes & chemins",
-      ui2M1: "Distance",
-      ui2M2: "D+ Max",
-      ui2M3: "Zone hors-ligne",
-      ui3Chip1: "Replay 3D prêt",
-      ui3Chip2: "HTML interactif",
-      ui3M1: "Parcours",
-      ui3M2: "Montée",
-      ui3M3: "Exporter",
+      showDesc: "Découvrez l’app Android en 30 secondes : navigation dédiée aux 4 activités, boucles sur mesure et zones 1–50 km, Replay 3D et Stories.",
 
-      featNum: "04 / OUTILS DE TERRAIN",
+      featNum: "03 / ATOUTS TERRAIN",
       featIntroTitle: "Des outils conçus pour le terrain réel.",
-      featIntroDesc: "Préparez l'itinéraire, observez le relief et choisissez les données à garder sous les yeux.",
+      featIntroDesc: "Préparez l’itinéraire, anticipez les imprévus et gardez les données clés sous les yeux en marche.",
 
       feat1Tag: "Morphologie & Cartes Hors-Ligne",
-      feat1Title: "Relief 3D DEM, pentes >30° & zones hors-ligne 1–50 km",
-      feat1Desc: "Explorez versants et crêtes avec le modèle 3D DEM, activez le calque local Pentes >30° (30°/35°/40°/45°+) pour l’hiver et téléchargez des zones 1–50 km hors ligne.",
+      feat1Title: "Explorez en 3D et anticipez les pentes hors ligne",
+      feat1Desc: "Téléchargez des zones 1–50 km même sans tracé, observez les versants en 3D DEM et activez le calque Pentes >30° sans réseau.",
+      feat1BoxHead: "CALQUE PENTES LOCAL >30°",
+      feat1BoxBadge: "HORS LIGNE · DEM 3D",
+      feat1Slope1: "Raide modéré",
+      feat1Slope2: "Soutenu",
+      feat1Slope3: "Très raide",
+      feat1Slope4: "Parois et couloirs",
+      feat1BoxFoot: "Calculé localement depuis le relief DEM · Zones 1–50 km",
 
       feat2Tag: "Itinéraires Circulaires",
-      feat2Title: "Une boucle selon vos envies",
-      feat2Desc: "Choisissez distance ou durée et un plafond de dénivelé : comparez les variantes pour votre sport, avec revêtement et bouton rapide A/R (requiert internet).",
+      feat2Title: "Boucles sur mesure avec le bon revêtement",
+      feat2Desc: "Réglez distance, durée et plafond D+ : vérifiez le revêtement (bitume, piste, chemin, sentier) et ajoutez un A/R en 1 touche (internet requis).",
+      feat2BoxHead: "EXEMPLE BOUCLE SUR MESURE",
+      feat2BoxBadge: "BOUTON RAPIDE A/R",
       feat2Dist: "Distance",
       feat2Gain: "Dénivelé",
       feat2Est: "Estimation",
-      ui1Credit: "Cartographie : © <a href=\"https://www.openstreetmap.org/copyright\" target=\"_blank\" rel=\"noopener noreferrer\">OpenStreetMap contributors</a> · SRTM/Sonny · <a href=\"https://opentopomap.org\" target=\"_blank\" rel=\"noopener noreferrer\">OpenTopoMap</a> (<a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY-SA 3.0</a>)",
-      ui2Credit: "Cartographie : © <a href=\"https://www.openstreetmap.org/copyright\" target=\"_blank\" rel=\"noopener noreferrer\">OpenStreetMap contributors</a>",
-      ui3Credit: "Orthophoto 2024 Région autonome Vallée d’Aoste (<a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY 4.0</a>) · Relief : <a href=\"https://mapterhorn.com/attribution/\" target=\"_blank\" rel=\"noopener noreferrer\">Mapterhorn</a>",
-      feat1Credit: "© Province autonome de Bolzano · Orthophoto 2023 (<a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY 4.0</a>) · Relief : <a href=\"https://mapterhorn.com/attribution/\" target=\"_blank\" rel=\"noopener noreferrer\">Mapterhorn</a>",
-      feat2Credit: "Cartographie : © <a href=\"https://www.openstreetmap.org/copyright\" target=\"_blank\" rel=\"noopener noreferrer\">OpenStreetMap contributors</a>",
+      feat2Surf1: "Piste cyclable",
+      feat2Surf2: "Bitume",
+      feat2Surf3: "Chemin",
+      feat2Surf4: "Sentier",
 
-      feat3Tag: "Efficacité & Lumière Naturelle",
-      feat3Title: "Écran AMOLED, GPS Eco 5s & coucher du soleil hors-ligne",
-      feat3Desc: "Affichage noir haute autonomie, GPS Eco toutes les 5 s pour longs treks, météo départ vs sommet et coucher du soleil 100 % hors ligne.",
-      feat3Header: "MODE AMOLED ACTIF",
-      feat3Gps: "GPS : PRÉCIS",
-      feat3Altitude: "Altitude actuelle",
-      feat3Gain: "Dénivelé D+",
-      feat3Dist: "Distance",
-      feat3Battery: "Temps actif",
-      feat3SunsetLeft: "☀ Coucher à 18:14",
-      feat3SunsetRight: "3h 20m de jour · calcul hors-ligne",
+      feat3Tag: "Autonomie & Retour",
+      feat3Title: "Rentrez avant la nuit avec une autonomie record",
+      feat3Desc: "Mode AMOLED noir pur, GPS Eco 5 s économe en énergie et coucher du soleil local avec météo au sommet.",
+      feat3P1Title: "Écran AMOLED noir pur",
+      feat3P1Desc: "Interface épurée sur fond noir pour réduire la consommation pendant la marche.",
+      feat3P2Title: "Mode GPS Eco (5 s)",
+      feat3P2Desc: "Espace les points GPS pour les longues sorties et treks de plusieurs jours.",
+      feat3P3Title: "Coucher du soleil hors ligne",
+      feat3P3Desc: "Heure solaire, lumière restante et alerte si l’arrivée dépasse la nuit sans réseau.",
+      feat3P4Title: "Météo départ vs sommet",
+      feat3P4Desc: "Comparaison vent, rafales et orages entre le point de départ et l’altitude maximale.",
 
-      feat4Tag: "Navigation, Historique & Sécurité",
-      feat4Title: "Montées live, coupe voiture, Objectifs & Replay 3D",
-      feat4Desc: "Tout l’essentiel sur le terrain et après l’effort — zéro paywall, aucune fonction bloquée par abonnement.",
+      feat4Tag: "Terrain & Historique",
+      feat4Title: "Montées live, coupe voiture et zéro abonnement",
+      feat4Desc: "Tout l’essentiel sur le terrain et après la sortie — aucune fonction bloquée par un forfait mensuel.",
       feat4P1Title: "Montées live & Retour hors ligne",
       feat4P1Desc: "Pente et D+ restant hors ligne, écart d’allure, sens inverse sur tout GPX et TracBack.",
       feat4P2Title: "Fusion & Coupe parking auto",
@@ -673,7 +635,7 @@
       feat4P4Title: "Objectifs, Replay 3D & Pro",
       feat4P4Desc: "Objectifs, séries, 20 médailles, Charge 12 sem., usure équipement et export HTML/GPX.",
 
-      privNum: "07 / CONFIDENTIALITÉ ET CONTRÔLE",
+      privNum: "05 / CONFIDENTIALITÉ ET CONTRÔLE",
       privTitle: "Vos parcours n'appartiennent qu'à vous.",
       privDesc: "L'historique reste sur votre appareil sans compte obligatoire. Cartes en ligne, sauvegarde Drive, Amis et suivi live sont réglables dans les paramètres et n'envoient que le strict nécessaire.",
       privB1Title: "Historique stocké sur l'appareil",
@@ -686,7 +648,7 @@
       privB3Desc: "Ni ce site ni l'application n'intègrent Google Analytics, pixel Facebook ou régies publicitaires.",
       privBtn: "Lire la politique de confidentialité complète",
 
-      faqNum: "08 / QUESTIONS FRÉQUENTES",
+      faqNum: "06 / QUESTIONS FRÉQUENTES",
       faqTitle: "Tout ce que vous devez savoir.",
       faqDesc: "Réponses claires et transparentes sur les fonctions incluses, le mode hors ligne, la vie privée et Android.",
       q1: "Traccialto est-elle vraiment gratuite sans abonnement ?",
@@ -710,9 +672,17 @@
       qrDesc: "Scannez le QR avec votre téléphone",
       closingFoot: "Android 8+ · Gratuit · Sans publicité",
       navWatches: "Garmin",
-      incNum: "05 / TOUT INCLUS À 0 €",
-      incTitle: "Fonctions complètes incluses gratuitement, sans formule payante.",
-      incDesc: "Aucun paywall, aucun essai limité et aucun compte obligatoire : chaque outil de planification, navigation hors ligne, analyse et sécurité de Traccialto est disponible gratuitement sur Android.",
+      incNum: "TOUT INCLUS À 0 €",
+      incTitle: "Ce qui est payant ailleurs est gratuit ici.",
+      incDesc: "Aucun paywall, aucun essai expiré ni compte obligatoire.",
+      cmp1Lbl: "Cartes hors ligne 1–50 km & 3D DEM",
+      cmp2Lbl: "Montées live, pentes >30° & Eco",
+      cmp3Lbl: "Export GPX 1.1, KML & Replay 3D",
+      cmp4Lbl: "Pub, compte ou abonnement",
+      cmp4Val: "Zéro · Pour toujours",
+      incDrawerBtn: "Voir la liste complète des fonctions incluses (4 catégories)",
+      videoPlayBtn: "Voir l’aperçu (30 s)",
+      watchPlayBtn: "Voir démo Garmin (16 s)",
       incFreeBadge: "Inclus · 0 €",
       incC1Title: "Planification & Cartographie",
       incC1I1: "<strong>Zones hors ligne 1–50 km</strong>, 3D DEM et calque pentes &gt;30° local",
@@ -734,7 +704,7 @@
       incC4I2: "<strong>Zéro publicité et zéro SDK</strong> de suivi ou profilage",
       incC4I3: "<strong>Sauvegarde privée Google Drive</strong> dans votre dossier masqué <code>appDataFolder</code>",
       incC4I4: "<strong>Espace Amis facultatif</strong> par <code>@username</code> sans exposer l’e-mail",
-      watchNum: "06 / MONTRES GARMIN CONNECT IQ",
+      watchNum: "04 / MONTRES GARMIN CONNECT IQ",
       watchTitle: "Aussi au poignet avec Garmin Connect IQ.",
       watchDesc: "Partez téléphone dans le sac ou uniquement avec votre montre Garmin : arcs FC/vitesse, suivi des côtes en direct, radar carrefours et fontaines, boussole eau hors ligne et veille écran AMOLED, synchronisés par Bluetooth sans cloud tiers.",
       watchWearKicker: "Garmin · Mode Compagnon Bluetooth",
@@ -773,12 +743,8 @@
       bikeImgAlt: "Bicicleta gravel en un puerto de montaña",
       runImgAlt: "Carrera junto a senda peatonal y río",
       walkImgAlt: "Caminata por paseo arbolado junto al lago",
-      ui1ImgAlt: "Ruta circular de montaña en mapa topográfico OpenTopoMap offline",
-      ui2ImgAlt: "Ruta urbana en Roma sobre OpenStreetMap en Traccialto",
-      ui3ImgAlt: "Vista Replay 3D alpina en Traccialto con traza bicolor y cursor direccional",
-      feat1ImgAlt: "Vista real 3D DEM del macizo completo de las Odle con ruta alpina y control 2D/3D en Traccialto",
-      feat2ImgAlt: "Ruta circular en Roma dentro de Traccialto con comparación de tres alternativas",
-      feat3BoxAria: "Vista previa del modo AMOLED y cálculo de ocaso offline",
+      feat1BoxAria: "Franjas de pendiente local y zonas sin conexión",
+      feat2BoxAria: "Parámetros de ruta circular y reparto de firme",
       qrAlt: "Código QR para abrir Traccialto en Google Play",
       footerPrivacyLink: "Política de privacidad",
 
@@ -793,7 +759,7 @@
       heroTitle: "Una sola app,<br>cuatro disciplinas.",
       heroLead: "Planifica, navega sin conexión y revisa cada salida en Android: mapas 1–50 km, 3D DEM, subidas live, GPS Eco 5s y Garmin Connect IQ. Todo gratis (0 €), sin cuenta ni anuncios.",
       btnHeroDownload: "Descargar gratis en Google Play",
-      btnHeroExplore: "Comparar los 4 modos",
+      btnHeroExplore: "Ver la app en 30 s",
 
       spec1Val: "4 actividades",
       spec1Lbl: "Rutas y POI dedicados",
@@ -849,8 +815,6 @@
       walkF3: "<strong>Pasos, calorías, 20 medallas</strong>, diario con fotos y recorte auto en coche",
       walkPill: "Ideal para paseos, parques y caminatas suaves",
 
-      startNum: "02 / DE LA IDEA A LA SALIDA",
-      startTitle: "Menos preparativos. Más tiempo al aire libre.",
       s1Title: "Elige la actividad",
       s1Desc: "Senderismo, bicicleta, carrera o caminata: métricas, puntos en el mapa y rutas adaptadas a ti.",
       s2Title: "Prepara tu salida",
@@ -858,65 +822,53 @@
       s3Title: "Ponte en marcha y sigue tu progreso",
       s3Desc: "Sigue la ruta o graba con libertad. Al regresar encontrarás mapa, tiempos y perfil en tu historial.",
 
-      showNum: "03 / DENTRO DE LA APP",
+      showNum: "02 / DENTRO DE LA APP",
       showTitle: "Diseñada para leerse bien en cada salida al aire libre.",
-      showDesc: "Vista previa de pantallas incluidas gratis en Android: navegación dedicada para las 4 actividades, circulares a medida y zonas 1–50 km, Replay 3D e Historias con fotos.",
-      show1Title: "Mapa topo, T1–T6 y ocaso offline",
-      show1Desc: "Indicaciones de voz en giros, alerta fuera de ruta y luz solar sin cobertura.",
-      show2Title: "Bici, Carrera y Caminata con rutas a medida",
-      show2Desc: "Rutas ciclistas, ritmo por km al correr, mapa limpio para caminar y zonas 1–50 km.",
-      show3Title: "Replay 3D, Historias y export HTML",
-      show3Desc: "Revive tu track en 3D, crea una Historia con fotos o exporta una web autónoma.",
-      ui1Chip1: "T3 · Sendero alpino",
-      ui1Chip2: "☀ Ocaso 18:14 · 3h 20m luz",
-      ui1M1: "Altitud",
-      ui1M3: "Tu ritmo",
-      ui2Chip1: "Circular Bici",
-      ui2Chip2: "Ciclovías y pistas",
-      ui2M1: "Distancia",
-      ui2M2: "D+ Máx",
-      ui2M3: "Zona offline",
-      ui3Chip1: "Replay 3D listo",
-      ui3Chip2: "HTML interactivo",
-      ui3M1: "Ruta",
-      ui3M2: "Subida",
-      ui3M3: "Exportar",
+      showDesc: "Mira 30 segundos reales de la app en Android: navegación dedicada para las 4 actividades, circulares a medida con zonas 1–50 km, Replay 3D e Historias.",
 
-      featNum: "04 / HERRAMIENTAS DE TERRENO",
+      featNum: "03 / VENTAJAS EN RUTA",
       featIntroTitle: "Herramientas creadas para el terreno real.",
-      featIntroDesc: "Prepara el itinerario, estudia el terreno y elige qué métricas mantener a la vista.",
+      featIntroDesc: "Prepara tu itinerario, evita imprevistos y mantén cada dato clave legible en marcha.",
 
       feat1Tag: "Morfología & Mapas Offline",
-      feat1Title: "Relieve 3D DEM, pendientes >30° y zonas offline 1–50 km",
-      feat1Desc: "Explora laderas y crestas con el modelo 3D DEM, activa la capa local Pendientes >30° (30°/35°/40°/45°+) para invierno y descarga áreas 1–50 km sin conexión.",
+      feat1Title: "Explora en 3D y detecta tramos críticos offline",
+      feat1Desc: "Descarga zonas 1–50 km sin ruta previa, observa laderas en 3D DEM y activa la capa Pendientes >30° sin cobertura.",
+      feat1BoxHead: "CAPA PENDIENTES LOCAL >30°",
+      feat1BoxBadge: "OFFLINE · DEM 3D",
+      feat1Slope1: "Pendiente moderada",
+      feat1Slope2: "Exigente",
+      feat1Slope3: "Muy empinado",
+      feat1Slope4: "Paredes y canales",
+      feat1BoxFoot: "Calculado en local desde el relieve DEM · Zonas 1–50 km",
 
       feat2Tag: "Rutas Circulares",
-      feat2Title: "Una ruta circular a tu medida",
-      feat2Desc: "Elige distancia o duración y un tope de desnivel: compara opciones para tu actividad con reparto de firme y botón I/V (requiere internet).",
+      feat2Title: "Circulares a medida con el firme adecuado",
+      feat2Desc: "Elige distancia, duración y tope de desnivel: revisa la superficie (asfalto, carril bici, tierra, sendero) y crea un I/V en 1 toque (con red).",
+      feat2BoxHead: "EJEMPLO CIRCULAR A MEDIDA",
+      feat2BoxBadge: "BOTÓN RÁPIDO I/V",
       feat2Dist: "Distancia",
       feat2Gain: "Desnivel",
       feat2Est: "Estimación",
-      ui1Credit: "Cartografía: © <a href=\"https://www.openstreetmap.org/copyright\" target=\"_blank\" rel=\"noopener noreferrer\">OpenStreetMap contributors</a> · SRTM/Sonny · <a href=\"https://opentopomap.org\" target=\"_blank\" rel=\"noopener noreferrer\">OpenTopoMap</a> (<a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY-SA 3.0</a>)",
-      ui2Credit: "Cartografía: © <a href=\"https://www.openstreetmap.org/copyright\" target=\"_blank\" rel=\"noopener noreferrer\">OpenStreetMap contributors</a>",
-      ui3Credit: "Ortofoto 2024 Región autónoma Valle d’Aosta (<a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY 4.0</a>) · Relieve: <a href=\"https://mapterhorn.com/attribution/\" target=\"_blank\" rel=\"noopener noreferrer\">Mapterhorn</a>",
-      feat1Credit: "© Prov. autónoma de Bolzano · Ortofoto 2023 (<a href=\"https://creativecommons.org/licenses/by/4.0/\" target=\"_blank\" rel=\"noopener noreferrer\">CC BY 4.0</a>) · Relieve: <a href=\"https://mapterhorn.com/attribution/\" target=\"_blank\" rel=\"noopener noreferrer\">Mapterhorn</a>",
-      feat2Credit: "Cartografía: © <a href=\"https://www.openstreetmap.org/copyright\" target=\"_blank\" rel=\"noopener noreferrer\">OpenStreetMap contributors</a>",
+      feat2Surf1: "Carril bici",
+      feat2Surf2: "Asfalto",
+      feat2Surf3: "Tierra",
+      feat2Surf4: "Sendero",
 
-      feat3Tag: "Eficiencia y Luz Solar",
-      feat3Title: "Pantalla AMOLED, GPS Eco 5s y ocaso offline",
-      feat3Desc: "Pantalla negra de máxima autonomía, GPS Eco cada 5 s para travesías largas, clima inicio vs. cima y atardecer calculado 100 % offline.",
-      feat3Header: "MODO AMOLED ACTIVO",
-      feat3Gps: "GPS: EXACTO",
-      feat3Altitude: "Altitud actual",
-      feat3Gain: "Desnivel D+",
-      feat3Dist: "Distancia",
-      feat3Battery: "Tiempo activo",
-      feat3SunsetLeft: "☀ Ocaso hoy 18:14",
-      feat3SunsetRight: "3h 20m de luz · cálculo offline",
+      feat3Tag: "Autonomía y Regreso",
+      feat3Title: "Vuelve antes del anochecer con batería para días",
+      feat3Desc: "Pantalla AMOLED negra pura, GPS Eco 5 s de bajo consumo y ocaso calculado offline con clima en cumbre.",
+      feat3P1Title: "Pantalla AMOLED en negro puro",
+      feat3P1Desc: "Vista esencial de alto contraste sobre fondo negro para alargar la batería.",
+      feat3P2Title: "Modo GPS Eco (5 s)",
+      feat3P2Desc: "Espacia la lectura GPS en rutas largas y travesías de varios días.",
+      feat3P3Title: "Atardecer calculado offline",
+      feat3P3Desc: "Hora de ocaso, luz restante y aviso de llegada nocturna sin cobertura móvil.",
+      feat3P4Title: "Clima inicio vs. cima",
+      feat3P4Desc: "Compara viento, rachas y tormentas entre la salida y la cota más alta.",
 
-      feat4Tag: "Navegación, Historial y Seguridad",
-      feat4Title: "Subidas live, recorte auto, Logros y Replay 3D",
-      feat4Desc: "Todo lo necesario en el sendero y al terminar tu salida — cero muros de pago ni funciones bloqueadas por suscripción.",
+      feat4Tag: "En Ruta y Historial",
+      feat4Title: "Subidas live, recorte coche y cero suscripciones",
+      feat4Desc: "Todo lo necesario en el sendero y al regresar — sin funciones bloqueadas tras cuotas mensuales.",
       feat4P1Title: "Subidas live y Regreso offline",
       feat4P1Desc: "Pendiente y D+ restante offline, comparador de ritmo, sentido inverso en GPX y TracBack.",
       feat4P2Title: "Unir salidas y Recorte en coche",
@@ -926,7 +878,7 @@
       feat4P4Title: "Logros, Replay 3D y Pro",
       feat4P4Desc: "Objetivos, rachas, 20 medallas, Carga 12 sem., desgaste equipo y export HTML/GPX.",
 
-      privNum: "07 / PRIVACIDAD Y CONTROL",
+      privNum: "05 / PRIVACIDAD Y CONTROL",
       privTitle: "Tus rutas solo te pertenecen a ti.",
       privDesc: "El historial se conserva en tu dispositivo sin cuenta obligatoria. Mapas online, copia en Drive, Amigos y directo cifrado pueden gestionarse desde Ajustes y solo envían los datos estrictamente necesarios.",
       privB1Title: "Historial en el dispositivo",
@@ -939,7 +891,7 @@
       privB3Desc: "Ni esta web ni la app incluyen Google Analytics, píxel de Facebook ni redes publicitarias.",
       privBtn: "Leer política de privacidad completa",
 
-      faqNum: "08 / PREGUNTAS FRECUENTES",
+      faqNum: "06 / PREGUNTAS FRECUENTES",
       faqTitle: "Todo lo que necesitas saber.",
       faqDesc: "Respuestas claras y transparentes sobre funciones incluidas, modo sin conexión, privacidad y Android.",
       q1: "¿Traccialto es realmente gratis sin suscripciones?",
@@ -963,9 +915,17 @@
       qrDesc: "Escanea el QR con tu móvil para instalar",
       closingFoot: "Android 8+ · Gratis · Sin publicidad",
       navWatches: "Garmin",
-      incNum: "05 / TODO INCLUIDO A 0 €",
-      incTitle: "Funciones completas incluidas gratis, sin planes de pago.",
-      incDesc: "Sin muros de pago, sin pruebas limitadas y sin cuenta obligatoria: cada herramienta de planificación, navegación sin conexión, análisis y seguridad de Traccialto está disponible gratis en Android.",
+      incNum: "TODO INCLUIDO A 0 €",
+      incTitle: "Lo que en otros sitios cuesta suscripción, aquí es gratis.",
+      incDesc: "Sin muros de pago, sin pruebas limitadas ni cuenta obligatoria.",
+      cmp1Lbl: "Mapas offline 1–50 km y 3D DEM",
+      cmp2Lbl: "Subidas live, >30° y GPS Eco",
+      cmp3Lbl: "Export GPX 1.1, KML y Replay 3D",
+      cmp4Lbl: "Anuncios, cuenta o muros de pago",
+      cmp4Val: "Cero · Para siempre",
+      incDrawerBtn: "Ver lista completa de funciones incluidas (4 categorías)",
+      videoPlayBtn: "Ver vista previa (30 s)",
+      watchPlayBtn: "Ver demo Garmin (16 s)",
       incFreeBadge: "Incluido · 0 €",
       incC1Title: "Planificación y Cartografía",
       incC1I1: "<strong>Zonas sin conexión 1–50 km</strong>, 3D DEM y capa pendientes &gt;30° local",
@@ -987,7 +947,7 @@
       incC4I2: "<strong>Cero anuncios y cero SDK</strong> de rastreo o perfilado",
       incC4I3: "<strong>Copia privada Google Drive</strong> en tu carpeta oculta <code>appDataFolder</code>",
       incC4I4: "<strong>Sección Amigos opcional</strong> con <code>@username</code> sin exponer tu correo",
-      watchNum: "06 / RELOJES GARMIN CONNECT IQ",
+      watchNum: "04 / RELOJES GARMIN CONNECT IQ",
       watchTitle: "También en tu muñeca con Garmin Connect IQ.",
       watchDesc: "Sal con el móvil en la mochila o solo con tu reloj Garmin: arcos de pulso y velocidad, subidas en vivo, radar de cruces y fuentes, brújula de agua sin conexión y reposo AMOLED, con sincronización Bluetooth directa sin nubes externas.",
       watchWearKicker: "Garmin · Modo Companion Bluetooth",
@@ -1058,18 +1018,105 @@
     document.querySelectorAll(".site-lang-pill button").forEach(function (btn) {
       btn.classList.toggle("active", btn.getAttribute("data-l") === lang);
     });
+    const mobToggle = document.querySelector(".lang-toggle-mobile");
+    if (mobToggle) mobToggle.textContent = lang.toUpperCase() + " ▾";
   }
 
   window.setSiteLanguage = setLanguage;
 
+  function activateMode(mode) {
+    if (!mode) return;
+    document.querySelectorAll(".disc-tab-btn").forEach(function (btn) {
+      btn.setAttribute("aria-selected", String(btn.getAttribute("data-mode") === mode));
+    });
+    document.querySelectorAll(".disc-cell").forEach(function (panel) {
+      panel.classList.toggle("is-active", panel.id === "disc-" + mode);
+    });
+  }
+
   document.addEventListener("DOMContentLoaded", function () {
     setLanguage(detectLang());
+
+    const langWrap = document.querySelector(".lang-wrap");
+    const mobToggle = document.querySelector(".lang-toggle-mobile");
+    if (mobToggle && langWrap) {
+      mobToggle.addEventListener("click", function (e) {
+        e.stopPropagation();
+        const open = !langWrap.classList.contains("open");
+        langWrap.classList.toggle("open", open);
+        mobToggle.setAttribute("aria-expanded", String(open));
+      });
+    }
 
     document.querySelectorAll(".site-lang-pill button").forEach(function (btn) {
       btn.addEventListener("click", function () {
         const l = this.getAttribute("data-l");
         if (l) setLanguage(l);
+        if (langWrap) langWrap.classList.remove("open");
+        if (mobToggle) mobToggle.setAttribute("aria-expanded", "false");
       });
+    });
+
+    document.querySelectorAll(".disc-tab-btn").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        activateMode(this.getAttribute("data-mode"));
+      });
+    });
+
+    document.querySelectorAll('.mode-strip[href^="#disc-"]').forEach(function (link) {
+      link.addEventListener("click", function () {
+        activateMode(this.getAttribute("href").replace("#disc-", ""));
+      });
+    });
+
+    if (window.location.hash && window.location.hash.startsWith("#disc-")) {
+      activateMode(window.location.hash.replace("#disc-", ""));
+    }
+
+    document.querySelectorAll(".demo-video-shell").forEach(function (shell) {
+      const video = shell.querySelector("video");
+      const cover = shell.querySelector(".video-play-cover");
+      if (!video || !cover) return;
+      video.removeAttribute("controls");
+      const launch = function () {
+        cover.remove();
+        video.setAttribute("controls", "");
+        const p = video.play();
+        if (p && typeof p.catch === "function") p.catch(function () {});
+      };
+      cover.addEventListener("click", launch);
+      video.addEventListener("play", function () {
+        if (cover.parentNode) {
+          cover.remove();
+          video.setAttribute("controls", "");
+        }
+      }, { once: true });
+    });
+
+    const compactMenu = document.querySelector(".compact-menu");
+    document.addEventListener("click", function (event) {
+      if (compactMenu && (!compactMenu.contains(event.target) || event.target.closest("a"))) {
+        compactMenu.open = false;
+      }
+      if (langWrap && !langWrap.contains(event.target)) {
+        langWrap.classList.remove("open");
+        if (mobToggle) mobToggle.setAttribute("aria-expanded", "false");
+      }
+    });
+    document.addEventListener("keydown", function (event) {
+      if (event.key === "Escape") {
+        if (compactMenu && compactMenu.open) {
+          compactMenu.open = false;
+          compactMenu.querySelector("summary").focus();
+        }
+        if (langWrap && langWrap.classList.contains("open")) {
+          langWrap.classList.remove("open");
+          if (mobToggle) {
+            mobToggle.setAttribute("aria-expanded", "false");
+            mobToggle.focus();
+          }
+        }
+      }
     });
   });
 })();
