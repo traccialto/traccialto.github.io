@@ -173,7 +173,7 @@ section[id] {
   font-size: 11px;
   font-weight: 700;
   color: var(--ink-soft);
-  padding: 5px 9px;
+  padding: 5px 8px;
   cursor: pointer;
   line-height: 1;
   text-transform: uppercase;
@@ -480,6 +480,8 @@ section[id] {
   line-height: 1.14;
   color: var(--pine);
   letter-spacing: -0.03em;
+  overflow-wrap: break-word;
+  hyphens: auto;
 }
 .section-sub {
   margin: 10px 0 0;
@@ -1413,6 +1415,12 @@ section[id] {
 }
 
 /* Responsive */
+@media (max-width: 1160px) and (min-width: 1025px) {
+  .nav-links {
+    gap: 15px;
+  }
+}
+
 @media (max-width: 1024px) {
   .hero-grid,
   .section-head,

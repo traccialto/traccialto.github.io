@@ -22,6 +22,7 @@
           <button type="button" data-l="en">EN</button>
           <button type="button" data-l="fr">FR</button>
           <button type="button" data-l="es">ES</button>
+          <button type="button" data-l="de">DE</button>
         </div>
       </nav>
     </div>
@@ -52,7 +53,8 @@
       it: { title: "Licenze · Traccialto Live", navHome: "Home", navPrivacy: "Informativa Privacy", footerCopy: "© 2026 Traccialto." },
       en: { title: "Licenses · Traccialto Live", navHome: "Home", navPrivacy: "Privacy Notice", footerCopy: "© 2026 Traccialto." },
       fr: { title: "Licences · Traccialto Live", navHome: "Accueil", navPrivacy: "Confidentialité", footerCopy: "© 2026 Traccialto." },
-      es: { title: "Licencias · Traccialto Live", navHome: "Inicio", navPrivacy: "Privacidad", footerCopy: "© 2026 Traccialto." }
+      es: { title: "Licencias · Traccialto Live", navHome: "Inicio", navPrivacy: "Privacidad", footerCopy: "© 2026 Traccialto." },
+      de: { title: "Lizenzen · Traccialto Live", navHome: "Startseite", navPrivacy: "Datenschutz", footerCopy: "© 2026 Traccialto." }
     };
     const BODY = {
       en: `<h1>Live page components</h1>
@@ -72,7 +74,13 @@
         <p>Cartografía © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>.</p>
         <p>Compartir mediante APIs HTTPS de Google Firebase. <a href="https://firebase.google.com/terms" target="_blank" rel="noopener">Condiciones Firebase</a>.</p>
         <p><a href="privacy.html">Política de privacidad</a></p>
-        <p>MapLibre GL JS 6.14.0: <a href="assets/live/maplibre-LICENSE.txt">BSD-3-Clause</a>. Satélite: <a href="https://maps.eox.at/" target="_blank" rel="noopener">EOX Sentinel-2 cloudless 2024</a>, <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a>. Relieve: <a href="https://mapterhorn.com/attribution/" target="_blank" rel="noopener">Mapterhorn y fuentes</a>.</p>`
+        <p>MapLibre GL JS 6.14.0: <a href="assets/live/maplibre-LICENSE.txt">BSD-3-Clause</a>. Satélite: <a href="https://maps.eox.at/" target="_blank" rel="noopener">EOX Sentinel-2 cloudless 2024</a>, <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a>. Relieve: <a href="https://mapterhorn.com/attribution/" target="_blank" rel="noopener">Mapterhorn y fuentes</a>.</p>`,
+      de: `<h1>Komponenten der Live-Seite</h1>
+        <p>Leaflet 1.9.4: <a href="assets/live/leaflet-LICENSE.txt">BSD-2-Clause-Lizenz und Copyright</a>.</p>
+        <p>Kartendaten © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap-Mitwirkende</a>.</p>
+        <p>Live-Freigabe über die HTTPS-APIs von Google Firebase. <a href="https://firebase.google.com/terms" target="_blank" rel="noopener">Firebase-Nutzungsbedingungen</a>.</p>
+        <p><a href="privacy.html">Datenschutzerklärung</a></p>
+        <p>MapLibre GL JS 6.14.0: <a href="assets/live/maplibre-LICENSE.txt">BSD-3-Clause</a>. Satellit: <a href="https://maps.eox.at/" target="_blank" rel="noopener">EOX Sentinel-2 cloudless 2024</a>, <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a>. Gelände: <a href="https://mapterhorn.com/attribution/" target="_blank" rel="noopener">Mapterhorn und Quellen</a>.</p>`
     };
     function detect() {
       const s = localStorage.getItem("traccialto_lang");
@@ -81,6 +89,7 @@
       if (n.startsWith("it")) return "it";
       if (n.startsWith("fr")) return "fr";
       if (n.startsWith("es")) return "es";
+      if (n.startsWith("de")) return "de";
       return "en";
     }
     function apply(lang) {

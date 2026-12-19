@@ -196,6 +196,55 @@ const I18N = {
     controls3dHint: "Arrastra para explorar · dos dedos para girar e inclinar. Satélite: detalle variable.",
     unsupported3d: "Este navegador no admite la vista 3D.",
     modes: { trekking: "Senderismo", bicycle: "Bicicleta", running: "Carrera", walking: "Caminata" }
+  },
+  de: {
+    waitingConnection: "Verbindung wird hergestellt",
+    waitingFirstFix: "Warte auf ersten Standort",
+    center: "Zentrieren",
+    activityEnded: "Aktivität beendet",
+    paused: "Pausiert",
+    positionReceived: "Position empfangen",
+    sessionExpired: "Sitzung abgelaufen",
+    gpsOutdated: "Position veraltet · warte auf zuverlässiges GPS",
+    sessionTerminated: "Sitzung beendet, abgelaufen oder nicht verfügbar",
+    reconnecting: "Verbindung unterbrochen · neuer Versuch...",
+    linkInvalid: "Link fehlt oder ist ungültig",
+    httpsRequired: "Öffne den Link in einem aktuellen HTTPS-Browser",
+    connectionUnavailable: "Verbindung nicht verfügbar",
+    speed: "Geschwindigkeit",
+    speedRun: "Aktuelle Pace",
+    average: "Schnitt in Bewegung",
+    averageRun: "Durchschnittspace",
+    altitude: "Höhe",
+    distance: "Distanz",
+    elapsed: "Aktive Zeit",
+    ascent: "Anstieg D+",
+    movingTimeShort: "In Bewegung",
+    movingTime: "Zeit in Bewegung:",
+    lastGps: "Letztes zuverlässiges GPS: vor {s} Sek.",
+    noPosition: "Noch keine Position empfangen.",
+    collapse: "Statistiken minimieren",
+    expand: "Statistiken anzeigen",
+    trackLegend: "Blaue Spur: geplante Route · grün: empfangener Track",
+    statsSummary: "Infos zum Live-Tracking",
+    disclaimer: "Experimentelles Live-Tracking: kein Notrufdienst. Die Spur folgt den gefilterten empfangenen Punkten samt Korrekturen und kann einen kurzen Abschnitt vor dem Öffnen enthalten.",
+    mapStreets: "Karte",
+    mapSatellite: "Satellit",
+    map3D: "3D",
+    statsCompactLabel: "Statistiken",
+    licenses: "Lizenzen",
+    privacy: "Datenschutz",
+    mapTypesAria: "Kartentyp",
+    langPickerAria: "Sprachauswahl",
+    progressLabel: "Fortschritt · {p}%",
+    plannedWaiting: "Geplante Route · warte auf zuverlässiges GPS",
+    satelliteNotice: "Globales Satellitenbild: Detailgrad variiert je nach Region.",
+    loading3d: "Lade Satellit und 3D-Gelände…",
+    terrainAttrib: "Gelände © Mapterhorn und Quellen",
+    error3d: "Einige 3D-Daten sind nicht verfügbar. Du kannst zur Karte zurückkehren.",
+    controls3dHint: "Ziehen zum Erkunden · zwei Finger zum Drehen und Neigen. Satellit: Detailgrad variiert.",
+    unsupported3d: "3D wird von diesem Browser nicht unterstützt.",
+    modes: { trekking: "Wandern", bicycle: "Radfahren", running: "Laufen", walking: "Spazieren" }
   }
 };
 
@@ -206,6 +255,7 @@ let currentLang = (() => {
   if (n.startsWith("it")) return "it";
   if (n.startsWith("fr")) return "fr";
   if (n.startsWith("es")) return "es";
+  if (n.startsWith("de")) return "de";
   return "en";
 })();
 
